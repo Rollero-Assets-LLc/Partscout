@@ -1,0 +1,8 @@
+{
+  "name": "PartScout",
+  "description": "AI auto parts price finder that searches online auto parts stores for the lowest price, manufacturer OEM part numbers, and direct purchase links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
